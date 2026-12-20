@@ -9,6 +9,7 @@ CLI: run every command as `npx astryx <cmd>` (shown below as `astryx ...`).
 SETUP (once, in app entry e.g. main.tsx) — without these, components render unstyled:
   import "@astryxdesign/core/reset.css";
   import "@astryxdesign/core/astryx.css";
+  
 
 WORKFLOW — start every page from a template, never from scratch:
 1. `astryx build "<idea>"` — names the template to scaffold from and the parts it lacks.
